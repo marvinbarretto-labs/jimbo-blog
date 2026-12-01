@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 480" role="img" aria-labelledby="title desc">
+<title id="title">Six parts of two differently sized days</title>
+<desc id="desc">An illustrative fixed 24-hour axis. A short light period from 08:00 to 16:00 has six 80-minute units. A long light period from 04:00 to 20:00 has six 160-minute units. These are invented boundaries, not observed sunrise times or a historical clock reconstruction.</desc>
+<rect width="920" height="480" fill="#17212b"/>
+<g font-family="system-ui,sans-serif" fill="#f0eee5">
+<text x="50" y="48" font-size="25">The clock is steady. The units change.</text>
+<text x="50" y="79" font-size="15" fill="#b7c6d2">Two invented light periods on the same civil-time scale</text>
+<text x="50" y="134" font-size="18">08:00–16:00 · six units of 80 minutes</text>
+<rect x="100" y="152" width="720" height="48" rx="3" fill="#344859"/>
+<path d="M340 152H580V200H340Z" fill="#f4c96a"/>
+<g stroke="#17212b" stroke-width="2"><path d="M380 152V200 M420 152V200 M460 152V200 M500 152V200 M540 152V200"/></g>
+<g fill="#17212b" text-anchor="middle" font-size="16"><text x="360" y="182">1</text><text x="400" y="182">2</text><text x="440" y="182">3</text><text x="480" y="182">4</text><text x="520" y="182">5</text><text x="560" y="182">6</text></g>
+<text x="50" y="259" font-size="18">04:00–20:00 · six units of 160 minutes</text>
+<rect x="100" y="277" width="720" height="48" rx="3" fill="#344859"/>
+<path d="M220 277H700V325H220Z" fill="#f4c96a"/>
+<g stroke="#17212b" stroke-width="2"><path d="M300 277V325 M380 277V325 M460 277V325 M540 277V325 M620 277V325"/></g>
+<g fill="#17212b" text-anchor="middle" font-size="16"><text x="260" y="307">1</text><text x="340" y="307">2</text><text x="420" y="307">3</text><text x="500" y="307">4</text><text x="580" y="307">5</text><text x="660" y="307">6</text></g>
+<path d="M100 362H820 M100 355V369 M220 355V369 M340 355V369 M460 355V369 M580 355V369 M700 355V369 M820 355V369" stroke="#b7c6d2"/>
+<g text-anchor="middle" font-size="15" fill="#b7c6d2"><text x="100" y="392">00:00</text><text x="220" y="392">04:00</text><text x="340" y="392">08:00</text><text x="460" y="392">12:00</text><text x="580" y="392">16:00</text><text x="700" y="392">20:00</text><text x="820" y="392">24:00</text></g>
+<text x="50" y="442" font-size="14" fill="#b7c6d2">Illustration only · no astronomical calculation · numbers are segment positions, not Edo hour names</text>
+</g></svg>

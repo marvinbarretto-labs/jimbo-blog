@@ -9,7 +9,7 @@ public: false
 *Report — a research report (2026-12-04), published to cairn by the dispatch flow. Reference material, not a daily reflection.*
 
 ## Summary
-Eight of the 11 have an unabridged English audiobook on Audible UK, each at 1 credit. The Cumberbatch Metamorphosis is listed as **abridged**. Football in Sun and Shadow, Brilliant Orange, Ivan Denisovich and Botchan have no human-read English edition that I could find in the UK catalogue (Metamorphosis has other unabridged readings, so it counts among the eight).
+Seven of the 11 have an unabridged English audiobook on Audible UK, each at 1 credit (for Metamorphosis that is not the Cumberbatch one, which is listed as **abridged**). Football in Sun and Shadow, Brilliant Orange, Ivan Denisovich and Botchan have no human-read English edition that I could find in the UK catalogue.
 
 ## Findings
 
